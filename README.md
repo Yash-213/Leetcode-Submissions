@@ -370,6 +370,7 @@ In this repo i stored ans of leetcode quetions in java language
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3746-minimum-string-length-after-balanced-removals/) | Medium |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3838-weighted-word-mapping/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/Yash-213/Leetcode-Submissions/tree/main/4106-find-mismatched-segments-between-two-strings/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
@@ -573,6 +574,7 @@ In this repo i stored ans of leetcode quetions in java language
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3635-earliest-finish-time-for-land-and-water-rides-ii/) | Medium |
 | [3643-flip-square-submatrix-vertically](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3643-flip-square-submatrix-vertically/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
