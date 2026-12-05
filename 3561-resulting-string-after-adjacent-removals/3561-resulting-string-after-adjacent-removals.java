@@ -1,16 +1,20 @@
 class Solution {
     public String resultingString(String s) {
-        StringBuilder sb = new StringBuilder(s);
-        int l = 0;
-        while (l < sb.length() - 1) {
-            boolean flag = Math.abs(sb.charAt(l) - sb.charAt(l + 1)) == 1 || Math.abs(sb.charAt(l) - sb.charAt(l + 1)) == 25;
+        Stack<Character> sk = new Stack<>();
+        for (char c : s.toCharArray()) {
+            boolean flag = !sk.isEmpty() 
+                            && (Math.abs(c - sk.peek()) == 1 ||
+                                Math.abs(c - sk.peek()) == 25);
             if (flag) {
-                sb.delete(l, l + 2);
-                l = Math.max(0, l - 1);
+                sk.pop();
             } else {
-                l++;
+                sk.push(c);
             }
         }
-        return sb.toString();
+        StringBuilder sb = new StringBuilder();
+        while (!sk.isEmpty()) {
+            sb.append(sk.pop());
+        }
+        return sb.reverse().toString();
     }
 }
