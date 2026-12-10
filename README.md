@@ -138,6 +138,7 @@ In this repo i stored ans of leetcode quetions in java language
 | [2221-find-triangular-sum-of-an-array](https://github.com/Yash-213/Leetcode-Submissions/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Yash-213/Leetcode-Submissions/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
 | [2256-minimum-average-difference](https://github.com/Yash-213/Leetcode-Submissions/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/Yash-213/Leetcode-Submissions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2348-number-of-zero-filled-subarrays](https://github.com/Yash-213/Leetcode-Submissions/tree/main/2348-number-of-zero-filled-subarrays/) | Medium |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/Yash-213/Leetcode-Submissions/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/Yash-213/Leetcode-Submissions/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
@@ -422,6 +423,7 @@ In this repo i stored ans of leetcode quetions in java language
 | [2181-merge-nodes-in-between-zeros](https://github.com/Yash-213/Leetcode-Submissions/tree/main/2181-merge-nodes-in-between-zeros/) | Medium |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Yash-213/Leetcode-Submissions/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Yash-213/Leetcode-Submissions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/Yash-213/Leetcode-Submissions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/Yash-213/Leetcode-Submissions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2553-separate-the-digits-in-an-array](https://github.com/Yash-213/Leetcode-Submissions/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [2562-find-the-array-concatenation-value](https://github.com/Yash-213/Leetcode-Submissions/tree/main/2562-find-the-array-concatenation-value/) | Easy |
@@ -514,6 +516,7 @@ In this repo i stored ans of leetcode quetions in java language
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/Yash-213/Leetcode-Submissions/tree/main/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target/) | Medium |
 | [2043-simple-bank-system](https://github.com/Yash-213/Leetcode-Submissions/tree/main/2043-simple-bank-system/) | Medium |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Yash-213/Leetcode-Submissions/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/Yash-213/Leetcode-Submissions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2370-longest-ideal-subsequence](https://github.com/Yash-213/Leetcode-Submissions/tree/main/2370-longest-ideal-subsequence/) | Medium |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/Yash-213/Leetcode-Submissions/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
 | [2540-minimum-common-value](https://github.com/Yash-213/Leetcode-Submissions/tree/main/2540-minimum-common-value/) | Easy |
