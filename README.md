@@ -197,6 +197,7 @@ In this repo i stored ans of leetcode quetions in java language
 | [3843-first-element-with-unique-frequency](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3843-first-element-with-unique-frequency/) | Medium |
 | [3852-smallest-pair-with-different-frequencies](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3852-smallest-pair-with-different-frequencies/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3904-smallest-stable-index-ii/) | Medium |
@@ -1041,6 +1042,7 @@ In this repo i stored ans of leetcode quetions in java language
 | [3499-maximize-active-section-with-trade-i](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3499-maximize-active-section-with-trade-i/) | Medium |
 | [3713-longest-balanced-substring-i](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3713-longest-balanced-substring-i/) | Medium |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3751-total-waviness-of-numbers-in-range-i/) | Medium |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
