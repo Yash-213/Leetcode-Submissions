@@ -390,6 +390,7 @@ In this repo i stored ans of leetcode quetions in java language
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3894-traffic-signal-color/) | Easy |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/Yash-213/Leetcode-Submissions/tree/main/4106-find-mismatched-segments-between-two-strings/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
@@ -455,6 +456,7 @@ In this repo i stored ans of leetcode quetions in java language
 | [3838-weighted-word-mapping](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -679,6 +681,7 @@ In this repo i stored ans of leetcode quetions in java language
 | [3870-count-commas-in-range](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3870-count-commas-in-range/) | Easy |
 | [3871-count-commas-in-range-ii](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3871-count-commas-in-range-ii/) | Medium |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Yash-213/Leetcode-Submissions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
