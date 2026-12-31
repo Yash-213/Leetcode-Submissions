@@ -1061,6 +1061,7 @@ In this repo i stored ans of leetcode quetions in java language
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0997-find-the-town-judge](https://github.com/Yash-213/Leetcode-Submissions/tree/main/0997-find-the-town-judge/) | Easy |
+| [1791-find-center-of-star-graph](https://github.com/Yash-213/Leetcode-Submissions/tree/main/1791-find-center-of-star-graph/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
